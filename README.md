@@ -1,5 +1,4 @@
 # 🎓 Z-score-Based University Course Recommendation System  
-### 👥 Team Name: *Score Sensors*
 
 ## 📌 Purpose
 
@@ -85,24 +84,6 @@ Z-score-based_university_course_recommendation-system-main/
 ├── testing/               # Test files
 │   └── test_app.py
 └── README.md              # This file
-```
-
----
-
-## 👥 Team Members – Score Sensors
-
-| Student ID     | Name                         |
-|----------------|------------------------------|
-| 22UG1-0392     | K.G.V.T. Gamage              |
-| 22UG1-0542     | Y.I. Samarawickrama          |
-| 22UG1-0016     | K.G.T. Hashitha              |
-| 22UG1-0251     | S.K.P. Sanka                 |
-| 22UG1-0253     | J.K.R. Madhawa               |
-| 22UG1-0379     | G.K.S. Fernando              |
-| 22UG1-0331     | R.M.H.N. Rathnayaka          |
-| 22UG1-0885     | T.M.H.M. Indrajith           |
-| 22UG1-0230     | H.M.S.S.B. Herath            |
-
 ---
 
 ## 🤝 Contributing
@@ -122,6 +103,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
+## � Author
+
+This is an individual project developed by [Your Name].
+
+---
+
 ## 📞 Contact
 
-For questions or suggestions, please contact the team members listed above.
+For questions or suggestions, please contact the author.
