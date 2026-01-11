@@ -1,8 +1,11 @@
-# 🎓 Z-score-Based University Course Recommendation System  
+# 🎓 Z-Score Based University Course Recommendation System  
 
 ## 📌 Purpose
 
-This project aims to provide intelligent and personalized *university course recommendations* to students based on their *Z-score, **stream, and **preferences*. By leveraging machine learning, the system enhances the university application process and helps students make informed academic decisions aligned with their performance and goals.
+This project provides intelligent and personalized university course recommendations to students based on their **Z-score, academic stream, and preferences**.
+It uses machine learning to help students choose degree programs that best match their academic performance and career goals.
+
+The system is designed to support data-driven decision making in the university admission process and reduce the risk of students selecting unsuitable courses.
 
 ---
 
@@ -18,50 +21,51 @@ This project aims to provide intelligent and personalized *university course rec
 
 ## 🛠 Tech Stack & Tools
 
-| Layer                       | Tools Using                                                                        |
-|-----------------------------|------------------------------------------------------------------------------------|
-| 🎯 *Project Management*    | Trello for task tracking and team collaboration                                     |
-| 🎨 *UI/UX Design*          | Figma / Photoshop (Wireframes) <br> Figma (Prototype)                               |
-| 🧠 *Machine Learning Model*| Google Colab (recommended) / Jupyter Notebook                                       |
-| 🌐 *Front-End*             | Flask (HTML, CSS, JS) <br> React JS for dynamic UI                                  |
-| 🖥 *Back-End*               | Flask (Python-based REST API)                                                       |
-| 🗃 *Database Options*       | SQLite (local) <br> PyMongo (MongoDB cloud) <br> PyMySQL <br> Firebase Realtime DB  |
-| 🔐 *Authentication*        | JWT (session management) <br> Clerk (email verification) <br> Firebase Auth         |
-| 🔌 *API Testing*           | Postman                                                                             |
-| ✅ *QA Testing*            | Playwright (recommended) / PyTest                                                   |
-| ☁ *Deployment*             | AWS / Azure / Google Cloud (via Terraform)                                          |
-| 🧱 *Load Balancer*         | NGINX (for performance and brute-force attack protection)                           |
+| Layer                 | Tools Used                                                       |
+| --------------------- | ---------------------------------------------------------------- |
+| 🎯 Project Management | Trello (task tracking)                                           |
+| 🎨 UI / UX Design     | Figma (wireframes & prototype), Photoshop                        |
+| 🧠 Machine Learning   | Google Colab / Jupyter Notebook                                  |
+| 🌐 Front-End          | HTML, CSS, JavaScript, React JS                                  |
+| 🖥 Back-End           | Flask (Python REST API)                                          |
+| 🗃 Database           | SQLite, MongoDB (PyMongo), MySQL (PyMySQL), Firebase Realtime DB |
+| 🔐 Authentication     | JWT, Clerk, Firebase Authentication                              |
+| 🔌 API Testing        | Postman                                                          |
+| ✅ Testing             | PyTest / Playwright                                              |
+| ☁ Deployment          | AWS / Azure / Google Cloud                                       |
+| 🧱 Server & Security  | NGINX (load balancing & security)                                |
 
 ---
 
-## 🚀 Installation
+## 🧠 Machine Learning Model
 
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/your-username/Z-score-based_university_course_recommendation-system.git
-   cd Z-score-based_university_course_recommendation-system-main
-   ```
+The system uses a trained ML model that learns from:
 
-2. **Install dependencies**:
-   ```bash
-   pip install -r requirements.txt
-   ```
+* Past university admission data
+* Z-scores
+* Academic streams
+* Course cut-off values
 
-3. **Run the application**:
-   ```bash
-   python app.py
-   ```
-
-4. **Access the app**:
-   Open your browser and go to `http://localhost:5000`
+It predicts the most suitable degree programs for each student.
 
 ---
 
-## 📖 Usage
+## 📂 System Architecture
 
-1. Enter your Z-score and stream.
-2. Select your preferences.
-3. Get personalized course recommendations.
+* **Frontend** → React / HTML UI
+* **Backend** → Flask REST API
+* **ML Model** → Python (Colab / Jupyter)
+* **Database** → Stores users, scores, and predictions
+
+---
+
+## 🚀 How to Run
+
+1. Clone the repository
+2. Install backend dependencies
+3. Run the Flask API
+4. Start the frontend
+5. Access the system through browser
 
 ---
 
@@ -99,16 +103,8 @@ Z-score-based_university_course_recommendation-system-main/
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is created for academic and learning purposes.
 
 ---
 
-## � Author
 
-This is an individual project developed by [Your Name].
-
----
-
-## 📞 Contact
-
-For questions or suggestions, please contact the author.
