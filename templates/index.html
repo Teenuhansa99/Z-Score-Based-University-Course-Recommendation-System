@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Z-Score Based University Course Recommendation System</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
@@ -11,19 +11,19 @@
     <nav>
         <div class="container">
             <div class="nav-container">
-                <div class="logo">C</div>
+                <div class="logo">Z-Score Recommender</div>
                     <ul class="nav-links">
-                        <li><a href="#">Home</a></li>
-                        <li><a href="#">About</a></li>
-                        <li><a href="#">Services</a></li>
-                        <li><a href="#">Contact</a></li>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
             </div>
     </nav>
     
 
-    <div class="container">
+    <section id="home" class="container">
         <div class="outer">
             <div class="inner-left">
                 <h1>Enter your A/L Z-Score to get matching University Courses.</h1>
@@ -94,7 +94,67 @@
                 </div>
             </div>
         </div>
-    </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>Welcome to the Z-Score Based University Course Recommendation System, developed by Team Score Sensors. Our mission is to help Sri Lankan students make informed decisions about their university education by providing personalized course recommendations based on their Advanced Level (A/L) Z-scores, district, stream, and year.</p>
+            <p>This system leverages machine learning algorithms to analyze historical cutoff marks and predict suitable university courses that align with students' academic performance and preferences.</p>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service">
+                    <h3>Course Recommendations</h3>
+                    <p>Get personalized university course suggestions based on your Z-score and preferences.</p>
+                </div>
+                <div class="service">
+                    <h3>Data Analysis</h3>
+                    <p>Access comprehensive analysis of past cutoff marks and trends.</p>
+                </div>
+                <div class="service">
+                    <h3>Career Guidance</h3>
+                    <p>Receive insights into career prospects for different courses and streams.</p>
+                </div>
+                <div class="service">
+                    <h3>Stream Selection</h3>
+                    <p>Guidance on choosing between Biological Science and Physical Science streams.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>If you have any questions, suggestions, or need support, please reach out to our team:</p>
+            <div class="team-members">
+                <h3>Team Score Sensors</h3>
+                <ul>
+                    <li>K.G.V.T. Gamage (22UG1-0392)</li>
+                    <li>Y.I. Samarawickrama (22UG1-0542)</li>
+                    <li>K.G.T. Hashitha (22UG1-0016)</li>
+                    <li>S.K.P. Sanka (22UG1-0251)</li>
+                    <li>J.K.R. Madhawa (22UG1-0253)</li>
+                    <li>G.K.S. Fernando (22UG1-0379)</li>
+                    <li>R.M.H.N. Rathnayaka (22UG1-0331)</li>
+                    <li>T.M.H.M. Indrajith (22UG1-0885)</li>
+                    <li>H.M.S.S.B. Herath (22UG1-0230)</li>
+                </ul>
+            </div>
+            <p>For technical support or feedback, please email us at: scoresensors@university.edu.lk</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Z-Score Based University Course Recommendation System. All rights reserved.</p>
+        </div>
+    </footer>
 
 <!--<script src="{{ url_for('static', filename='main.js') }}"></script>-->
 <script src="{{ url_for('static', filename='script.js') }}"></script>
